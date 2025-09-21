@@ -1,0 +1,181 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Container */
+.cantainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+.deactive{
+    display: none;
+}
+
+/*list item */
+.listitem {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 22px;
+    background: #92a8cf;
+    padding: 0px 7px;
+    border-radius: 12px;
+}
+.cantainer-inner {
+  max-width: 800px;
+  width: 90%;
+}
+
+/* Banner */
+.baner {
+  background: white;
+  border-radius: 20px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.banner-inner h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #4a4a4a;
+}
+
+.banner-inner p {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  margin: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #764ba2, #667eea);
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Task Form */
+.inputForm,
+.addnotediv,
+.alltasks {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  width: 400px;
+  max-width: 90%;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.inputForm.deactive,
+.addnotediv.deactive,
+.alltasks.deactive {
+  display: none;
+}
+
+.inputForm h2,
+.addNote-inner h2,
+.alltasks h2 {
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+input[type="text"],
+textarea,
+input[type="date"],
+select {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 6px rgba(102, 126, 234, 0.4);
+}
+
+textarea {
+  min-height: 80px;
+  resize: none;
+}
+
+/* Close Buttons */
+.close,
+.addNoteclose,
+.closeall {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #888;
+  transition: 0.2s;
+}
+
+.close:hover,
+.addNoteclose:hover,
+.closeall:hover {
+  color: #ff4d4d;
+  transform: scale(1.2);
+}
+
+/* All tasks panel */
+.alltasks {
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.alltask-inner {
+  margin-top: 20px;
+}
+
+/* Scrollbar Style */
+.alltasks::-webkit-scrollbar {
+  width: 6px;
+}
+.alltasks::-webkit-scrollbar-thumb {
+  background: #764ba2;
+  border-radius: 10px;
+}
